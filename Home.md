@@ -13,7 +13,7 @@ allprojects {
 
 Add this to your app level build.gradle as dependency:
 ```Gradle
-compile 'com.github.Porush:FFChooser:v0.1-alpha'
+compile 'com.github.Porush:FFChooser:v0.1.2'
 ```
 
 # # Use
